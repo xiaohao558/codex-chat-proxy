@@ -1,0 +1,6 @@
+{
+  "port": 9090,
+  "target": "https://api.openai.com",
+  "model": "gpt-4o",
+  "apiKey": ""
+}
